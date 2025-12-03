@@ -39,24 +39,6 @@ $calculate = function($value1, $operator, $value2) {
     }
 };
 
-$calculate = function($value1, $operator, $value2) {
-    if ($operator === 'addition') {
-        return $value1 + $value2;
-    } elseif ($operator === 'subtraction') {
-        return $value1 - $value2;
-    } elseif ($operator === 'multiplication') {
-        return $value1 * $value2;
-    } elseif ($operator === 'division') {
-        if ($value2 != 0) {
-            return $value1 / $value2;
-        } else {
-            return "解なし";
-        }
-    } else {
-        return "無効な演算子です";
-    }
-};
-
 /*デバック
 http://localhost/calcs/1/addition/2 のとき、ブラウザに1 + 2 = 3を表示
 http://localhost/calcs/3/subtraction/1 のとき、ブラウザに3 - 1 = 2を表示
